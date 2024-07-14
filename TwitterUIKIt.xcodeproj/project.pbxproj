@@ -11,6 +11,10 @@
 		149254862C4412B500AE49FB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 149254852C4412B500AE49FB /* Assets.xcassets */; };
 		149254892C4412B500AE49FB /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 149254872C4412B500AE49FB /* LaunchScreen.storyboard */; };
 		149254982C44149E00AE49FB /* MainTabController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 149254972C44149E00AE49FB /* MainTabController.swift */; };
+		1492549A2C442C2100AE49FB /* FeedController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 149254992C442C2100AE49FB /* FeedController.swift */; };
+		1492549C2C442CC800AE49FB /* ExploreController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1492549B2C442CC800AE49FB /* ExploreController.swift */; };
+		1492549E2C442D0700AE49FB /* NotificationsController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1492549D2C442D0700AE49FB /* NotificationsController.swift */; };
+		149254A02C442D3600AE49FB /* ConversationsController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1492549F2C442D3600AE49FB /* ConversationsController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -20,6 +24,10 @@
 		149254882C4412B500AE49FB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		1492548A2C4412B500AE49FB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		149254972C44149E00AE49FB /* MainTabController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabController.swift; sourceTree = "<group>"; };
+		149254992C442C2100AE49FB /* FeedController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedController.swift; sourceTree = "<group>"; };
+		1492549B2C442CC800AE49FB /* ExploreController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExploreController.swift; sourceTree = "<group>"; };
+		1492549D2C442D0700AE49FB /* NotificationsController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationsController.swift; sourceTree = "<group>"; };
+		1492549F2C442D3600AE49FB /* ConversationsController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversationsController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -84,6 +92,10 @@
 			isa = PBXGroup;
 			children = (
 				149254972C44149E00AE49FB /* MainTabController.swift */,
+				149254992C442C2100AE49FB /* FeedController.swift */,
+				1492549B2C442CC800AE49FB /* ExploreController.swift */,
+				1492549D2C442D0700AE49FB /* NotificationsController.swift */,
+				1492549F2C442D3600AE49FB /* ConversationsController.swift */,
 			);
 			path = Controllers;
 			sourceTree = "<group>";
@@ -180,6 +192,10 @@
 			buildActionMask = 2147483647;
 			files = (
 				1492547D2C4412B200AE49FB /* AppDelegate.swift in Sources */,
+				1492549C2C442CC800AE49FB /* ExploreController.swift in Sources */,
+				1492549E2C442D0700AE49FB /* NotificationsController.swift in Sources */,
+				1492549A2C442C2100AE49FB /* FeedController.swift in Sources */,
+				149254A02C442D3600AE49FB /* ConversationsController.swift in Sources */,
 				149254982C44149E00AE49FB /* MainTabController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
