@@ -8,22 +8,18 @@
 
 /* Begin PBXBuildFile section */
 		1492547D2C4412B200AE49FB /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1492547C2C4412B200AE49FB /* AppDelegate.swift */; };
-		1492547F2C4412B200AE49FB /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1492547E2C4412B200AE49FB /* SceneDelegate.swift */; };
-		149254812C4412B200AE49FB /* ViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 149254802C4412B200AE49FB /* ViewController.swift */; };
-		149254842C4412B200AE49FB /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 149254822C4412B200AE49FB /* Main.storyboard */; };
 		149254862C4412B500AE49FB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 149254852C4412B500AE49FB /* Assets.xcassets */; };
 		149254892C4412B500AE49FB /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 149254872C4412B500AE49FB /* LaunchScreen.storyboard */; };
+		149254982C44149E00AE49FB /* MainTabController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 149254972C44149E00AE49FB /* MainTabController.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
 		149254792C4412B200AE49FB /* TwitterUIKIt.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TwitterUIKIt.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		1492547C2C4412B200AE49FB /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		1492547E2C4412B200AE49FB /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
-		149254802C4412B200AE49FB /* ViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ViewController.swift; sourceTree = "<group>"; };
-		149254832C4412B200AE49FB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
 		149254852C4412B500AE49FB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		149254882C4412B500AE49FB /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		1492548A2C4412B500AE49FB /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		149254972C44149E00AE49FB /* MainTabController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabController.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -56,15 +52,61 @@
 		1492547B2C4412B200AE49FB /* TwitterUIKIt */ = {
 			isa = PBXGroup;
 			children = (
+				149254952C44130D00AE49FB /* Model */,
+				149254942C44130B00AE49FB /* View */,
+				149254932C44130800AE49FB /* ViewModel */,
+				149254922C44130600AE49FB /* Controllers */,
+				149254912C44130400AE49FB /* API */,
+				149254902C44130200AE49FB /* Utils */,
 				1492547C2C4412B200AE49FB /* AppDelegate.swift */,
-				1492547E2C4412B200AE49FB /* SceneDelegate.swift */,
-				149254802C4412B200AE49FB /* ViewController.swift */,
-				149254822C4412B200AE49FB /* Main.storyboard */,
 				149254852C4412B500AE49FB /* Assets.xcassets */,
 				149254872C4412B500AE49FB /* LaunchScreen.storyboard */,
 				1492548A2C4412B500AE49FB /* Info.plist */,
 			);
 			path = TwitterUIKIt;
+			sourceTree = "<group>";
+		};
+		149254902C44130200AE49FB /* Utils */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Utils;
+			sourceTree = "<group>";
+		};
+		149254912C44130400AE49FB /* API */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = API;
+			sourceTree = "<group>";
+		};
+		149254922C44130600AE49FB /* Controllers */ = {
+			isa = PBXGroup;
+			children = (
+				149254972C44149E00AE49FB /* MainTabController.swift */,
+			);
+			path = Controllers;
+			sourceTree = "<group>";
+		};
+		149254932C44130800AE49FB /* ViewModel */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = ViewModel;
+			sourceTree = "<group>";
+		};
+		149254942C44130B00AE49FB /* View */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = View;
+			sourceTree = "<group>";
+		};
+		149254952C44130D00AE49FB /* Model */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			path = Model;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -127,7 +169,6 @@
 			files = (
 				149254892C4412B500AE49FB /* LaunchScreen.storyboard in Resources */,
 				149254862C4412B500AE49FB /* Assets.xcassets in Resources */,
-				149254842C4412B200AE49FB /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -138,23 +179,14 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				149254812C4412B200AE49FB /* ViewController.swift in Sources */,
 				1492547D2C4412B200AE49FB /* AppDelegate.swift in Sources */,
-				1492547F2C4412B200AE49FB /* SceneDelegate.swift in Sources */,
+				149254982C44149E00AE49FB /* MainTabController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXVariantGroup section */
-		149254822C4412B200AE49FB /* Main.storyboard */ = {
-			isa = PBXVariantGroup;
-			children = (
-				149254832C4412B200AE49FB /* Base */,
-			);
-			name = Main.storyboard;
-			sourceTree = "<group>";
-		};
 		149254872C4412B500AE49FB /* LaunchScreen.storyboard */ = {
 			isa = PBXVariantGroup;
 			children = (
@@ -297,7 +329,7 @@
 				INFOPLIST_FILE = TwitterUIKIt/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIMainStoryboardFile = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
@@ -325,7 +357,7 @@
 				INFOPLIST_FILE = TwitterUIKIt/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
-				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UIMainStoryboardFile = "";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
 				LD_RUNPATH_SEARCH_PATHS = (
