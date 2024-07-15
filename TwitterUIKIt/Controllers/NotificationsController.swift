@@ -17,8 +17,16 @@ class NotificationsController: UIViewController {
         super.viewDidLoad()
         view.backgroundColor = .systemRed
 
+        configureUI()
 
     }
     
     // MARK: - Helpers
+    
+    func configureUI() {
+        view.backgroundColor = .white
+        navigationItem.title = "Notifications"
+
+        
+    }
 }

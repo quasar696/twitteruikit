@@ -17,8 +17,16 @@ class ExploreController: UIViewController {
         super.viewDidLoad()
         view.backgroundColor = .systemBlue
 
+        configureUI()
 
     }
     
     // MARK: - Helpers
+    
+    func configureUI() {
+        view.backgroundColor = .white
+        navigationItem.title = "Explore"
+
+        
+    }
 }
