@@ -10,6 +10,7 @@
 		1458F0FE2C44EC000058ADF7 /* Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1458F0FD2C44EC000058ADF7 /* Extensions.swift */; };
 		1458F1012C4578CA0058ADF7 /* LoginController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1458F1002C4578CA0058ADF7 /* LoginController.swift */; };
 		1458F1032C457B2D0058ADF7 /* RegistrationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1458F1022C457B2D0058ADF7 /* RegistrationController.swift */; };
+		1458F1052C46254C0058ADF7 /* Utilities.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1458F1042C46254C0058ADF7 /* Utilities.swift */; };
 		1492547D2C4412B200AE49FB /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1492547C2C4412B200AE49FB /* AppDelegate.swift */; };
 		149254862C4412B500AE49FB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 149254852C4412B500AE49FB /* Assets.xcassets */; };
 		149254892C4412B500AE49FB /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 149254872C4412B500AE49FB /* LaunchScreen.storyboard */; };
@@ -24,6 +25,7 @@
 		1458F0FD2C44EC000058ADF7 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
 		1458F1002C4578CA0058ADF7 /* LoginController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginController.swift; sourceTree = "<group>"; };
 		1458F1022C457B2D0058ADF7 /* RegistrationController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegistrationController.swift; sourceTree = "<group>"; };
+		1458F1042C46254C0058ADF7 /* Utilities.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Utilities.swift; sourceTree = "<group>"; };
 		149254792C4412B200AE49FB /* TwitterUIKIt.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TwitterUIKIt.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		1492547C2C4412B200AE49FB /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		149254852C4412B500AE49FB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -93,6 +95,7 @@
 			isa = PBXGroup;
 			children = (
 				1458F0FD2C44EC000058ADF7 /* Extensions.swift */,
+				1458F1042C46254C0058ADF7 /* Utilities.swift */,
 			);
 			path = Utils;
 			sourceTree = "<group>";
@@ -216,6 +219,7 @@
 				149254A02C442D3600AE49FB /* ConversationsController.swift in Sources */,
 				1458F1012C4578CA0058ADF7 /* LoginController.swift in Sources */,
 				149254982C44149E00AE49FB /* MainTabController.swift in Sources */,
+				1458F1052C46254C0058ADF7 /* Utilities.swift in Sources */,
 				1458F0FE2C44EC000058ADF7 /* Extensions.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
