@@ -11,6 +11,7 @@
 		1458F1012C4578CA0058ADF7 /* LoginController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1458F1002C4578CA0058ADF7 /* LoginController.swift */; };
 		1458F1032C457B2D0058ADF7 /* RegistrationController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1458F1022C457B2D0058ADF7 /* RegistrationController.swift */; };
 		1458F1052C46254C0058ADF7 /* Utilities.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1458F1042C46254C0058ADF7 /* Utilities.swift */; };
+		1458F1072C4A39380058ADF7 /* GoogleService-Info.plist in Resources */ = {isa = PBXBuildFile; fileRef = 1458F1062C4A39380058ADF7 /* GoogleService-Info.plist */; };
 		1492547D2C4412B200AE49FB /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1492547C2C4412B200AE49FB /* AppDelegate.swift */; };
 		149254862C4412B500AE49FB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 149254852C4412B500AE49FB /* Assets.xcassets */; };
 		149254892C4412B500AE49FB /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 149254872C4412B500AE49FB /* LaunchScreen.storyboard */; };
@@ -19,13 +20,16 @@
 		1492549C2C442CC800AE49FB /* ExploreController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1492549B2C442CC800AE49FB /* ExploreController.swift */; };
 		1492549E2C442D0700AE49FB /* NotificationsController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1492549D2C442D0700AE49FB /* NotificationsController.swift */; };
 		149254A02C442D3600AE49FB /* ConversationsController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1492549F2C442D3600AE49FB /* ConversationsController.swift */; };
+		EC0A5656250A32BD505AADC2 /* Pods_TwitterUIKIt.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BB364E5BD5A6C9CEE2CC9F53 /* Pods_TwitterUIKIt.framework */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
+		12ED38CE730E3C0E519145E6 /* Pods-TwitterUIKIt.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-TwitterUIKIt.debug.xcconfig"; path = "Target Support Files/Pods-TwitterUIKIt/Pods-TwitterUIKIt.debug.xcconfig"; sourceTree = "<group>"; };
 		1458F0FD2C44EC000058ADF7 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
 		1458F1002C4578CA0058ADF7 /* LoginController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginController.swift; sourceTree = "<group>"; };
 		1458F1022C457B2D0058ADF7 /* RegistrationController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RegistrationController.swift; sourceTree = "<group>"; };
 		1458F1042C46254C0058ADF7 /* Utilities.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Utilities.swift; sourceTree = "<group>"; };
+		1458F1062C4A39380058ADF7 /* GoogleService-Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; path = "GoogleService-Info.plist"; sourceTree = "<group>"; };
 		149254792C4412B200AE49FB /* TwitterUIKIt.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TwitterUIKIt.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		1492547C2C4412B200AE49FB /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
 		149254852C4412B500AE49FB /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
@@ -36,6 +40,8 @@
 		1492549B2C442CC800AE49FB /* ExploreController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExploreController.swift; sourceTree = "<group>"; };
 		1492549D2C442D0700AE49FB /* NotificationsController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationsController.swift; sourceTree = "<group>"; };
 		1492549F2C442D3600AE49FB /* ConversationsController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConversationsController.swift; sourceTree = "<group>"; };
+		BB364E5BD5A6C9CEE2CC9F53 /* Pods_TwitterUIKIt.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_TwitterUIKIt.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		C43FE3C1BDD935200E74C4D2 /* Pods-TwitterUIKIt.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-TwitterUIKIt.release.xcconfig"; path = "Target Support Files/Pods-TwitterUIKIt/Pods-TwitterUIKIt.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -43,6 +49,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				EC0A5656250A32BD505AADC2 /* Pods_TwitterUIKIt.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -63,6 +70,8 @@
 			children = (
 				1492547B2C4412B200AE49FB /* TwitterUIKIt */,
 				1492547A2C4412B200AE49FB /* Products */,
+				22BCB82D62CA1CD5B1389530 /* Pods */,
+				C02DC7828D2A8084A633B3A7 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -86,6 +95,7 @@
 				1492547C2C4412B200AE49FB /* AppDelegate.swift */,
 				149254852C4412B500AE49FB /* Assets.xcassets */,
 				149254872C4412B500AE49FB /* LaunchScreen.storyboard */,
+				1458F1062C4A39380058ADF7 /* GoogleService-Info.plist */,
 				1492548A2C4412B500AE49FB /* Info.plist */,
 			);
 			path = TwitterUIKIt;
@@ -141,6 +151,23 @@
 			path = Model;
 			sourceTree = "<group>";
 		};
+		22BCB82D62CA1CD5B1389530 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				12ED38CE730E3C0E519145E6 /* Pods-TwitterUIKIt.debug.xcconfig */,
+				C43FE3C1BDD935200E74C4D2 /* Pods-TwitterUIKIt.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+		C02DC7828D2A8084A633B3A7 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				BB364E5BD5A6C9CEE2CC9F53 /* Pods_TwitterUIKIt.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
@@ -148,9 +175,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 1492548D2C4412B500AE49FB /* Build configuration list for PBXNativeTarget "TwitterUIKIt" */;
 			buildPhases = (
+				DB40BD8A9885BBCFB77C6D98 /* [CP] Check Pods Manifest.lock */,
 				149254752C4412B200AE49FB /* Sources */,
 				149254762C4412B200AE49FB /* Frameworks */,
 				149254772C4412B200AE49FB /* Resources */,
+				0BA91EB3420EE494BDD0743E /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -201,10 +230,53 @@
 			files = (
 				149254892C4412B500AE49FB /* LaunchScreen.storyboard in Resources */,
 				149254862C4412B500AE49FB /* Assets.xcassets in Resources */,
+				1458F1072C4A39380058ADF7 /* GoogleService-Info.plist in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		0BA91EB3420EE494BDD0743E /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-TwitterUIKIt/Pods-TwitterUIKIt-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-TwitterUIKIt/Pods-TwitterUIKIt-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-TwitterUIKIt/Pods-TwitterUIKIt-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		DB40BD8A9885BBCFB77C6D98 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-TwitterUIKIt-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		149254752C4412B200AE49FB /* Sources */ = {
@@ -359,12 +431,14 @@
 		};
 		1492548E2C4412B500AE49FB /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 12ED38CE730E3C0E519145E6 /* Pods-TwitterUIKIt.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = JHLKFV64C9;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = TwitterUIKIt/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
@@ -387,12 +461,14 @@
 		};
 		1492548F2C4412B500AE49FB /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = C43FE3C1BDD935200E74C4D2 /* Pods-TwitterUIKIt.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = JHLKFV64C9;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = TwitterUIKIt/Info.plist;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
