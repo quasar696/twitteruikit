@@ -6,6 +6,7 @@
 //
 
 import UIKit
+import FirebaseAuth
 
 class RegistrationController: UIViewController {
     // MARK: - Properties
@@ -33,7 +34,7 @@ class RegistrationController: UIViewController {
     }()
     
     private lazy var fullnameContainerView: UIView = {
-        let view = Utilities().inputContainerView(withImage: UIImage(imageLiteralResourceName: "ic_person_outline_white_2x"), textField: fulnameTextField)
+        let view = Utilities().inputContainerView(withImage: UIImage(imageLiteralResourceName: "ic_person_outline_white_2x"), textField: fullnameTextField)
 
         return view
     }()
@@ -55,7 +56,7 @@ class RegistrationController: UIViewController {
         return tf
     }()
     
-    private let fulnameTextField: UITextField = {
+    private let fullnameTextField: UITextField = {
         let tf = Utilities().textField(withPlaceholder: "Full Name")
         return tf
     }()
@@ -96,7 +97,16 @@ class RegistrationController: UIViewController {
     // MARK: - Selectors
     
     @objc func handleRegistration() {
-        print("sfsaf")
+        guard let email = emailTextField.text else {return}
+        guard let password = passwordTextField.text else {return}
+        
+        Auth.auth().createUser(withEmail: email, password: password) { (result, error) in
+            if let error = error {
+                print("Debug: Error is \(error.localizedDescription)")
+            }
+            
+            print("DEBUG: Seccessfully registered user")
+        }
     }
     
     @objc func handleAddProfilePhoto() {
