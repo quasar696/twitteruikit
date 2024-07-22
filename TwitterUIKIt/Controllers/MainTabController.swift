@@ -6,6 +6,7 @@
 //
 
 import UIKit
+import FirebaseAuth
 
 class MainTabController: UITabBarController {
     
@@ -20,24 +21,48 @@ class MainTabController: UITabBarController {
         return button
     }()
     
-    
-    // MARK: - Selectors
-    
-    @objc func actionButtonTapped() {
-        print(123)
-    }
-    
-    
     // MARK: - Lifecycle
 
     override func viewDidLoad() {
         super.viewDidLoad()
         
-        configureViewControllers()
+//        logUserOut()
+        view.backgroundColor = .twitterBlue
+        authenticateUserAndConfigureUI()
         configureTabBarAppearance()
         configureNavigationBarAppearance()
-        configureUI()
 
+    }
+    
+    
+    // MARK: - API
+    
+    func authenticateUserAndConfigureUI() {
+        if Auth.auth().currentUser == nil {
+            DispatchQueue.main.async {
+                let nav = UINavigationController(rootViewController: LoginController())
+                nav.modalPresentationStyle = .fullScreen
+                self.present(nav, animated: true, completion: nil)
+            }
+        } else {
+            configureViewControllers()
+            configureUI()
+        }
+    }
+    
+    func logUserOut() {
+        do {
+            try Auth.auth().signOut()
+        } catch let error {
+            print("DEBUG: Failed to sign out with error \(error.localizedDescription)")
+        }
+    }
+    
+    
+    // MARK: - Selectors
+    
+    @objc func actionButtonTapped() {
+        print(123)
     }
     
     // MARK: - Helpers

@@ -185,7 +185,7 @@
 				149254752C4412B200AE49FB /* Sources */,
 				149254762C4412B200AE49FB /* Frameworks */,
 				149254772C4412B200AE49FB /* Resources */,
-				0BA91EB3420EE494BDD0743E /* [CP] Embed Pods Frameworks */,
+				7A2901256F36C2E71AF36B5C /* [CP] Copy Pods Resources */,
 			);
 			buildRules = (
 			);
@@ -243,21 +243,21 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		0BA91EB3420EE494BDD0743E /* [CP] Embed Pods Frameworks */ = {
+		7A2901256F36C2E71AF36B5C /* [CP] Copy Pods Resources */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-TwitterUIKIt/Pods-TwitterUIKIt-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+				"${PODS_ROOT}/Target Support Files/Pods-TwitterUIKIt/Pods-TwitterUIKIt-resources-${CONFIGURATION}-input-files.xcfilelist",
 			);
-			name = "[CP] Embed Pods Frameworks";
+			name = "[CP] Copy Pods Resources";
 			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-TwitterUIKIt/Pods-TwitterUIKIt-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+				"${PODS_ROOT}/Target Support Files/Pods-TwitterUIKIt/Pods-TwitterUIKIt-resources-${CONFIGURATION}-output-files.xcfilelist",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-TwitterUIKIt/Pods-TwitterUIKIt-frameworks.sh\"\n";
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-TwitterUIKIt/Pods-TwitterUIKIt-resources.sh\"\n";
 			showEnvVarsInLog = 0;
 		};
 		DB40BD8A9885BBCFB77C6D98 /* [CP] Check Pods Manifest.lock */ = {
